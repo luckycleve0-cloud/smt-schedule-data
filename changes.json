@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:07:17",
+ "generated_at": "2026-11-30T17:07:10",
  "sets": [
   {
    "date": "2026-11-30",
@@ -32,6 +32,26 @@
     }
    ],
    "source": "site: izmeneniya_ponedelnik_30.11.pdf"
+  },
+  {
+   "date": "2026-12-01",
+   "day_title": null,
+   "week_type": null,
+   "items": [
+    {
+     "tape": 2,
+     "group": "207-ПК",
+     "subject": "Организация хранения",
+     "teacher": null,
+     "room": "Б Л-1",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_vtornik_01.12.pdf"
   }
  ]
 }
