@@ -1,38 +1,6 @@
 {
- "generated_at": "2026-11-30T17:07:10",
+ "generated_at": "2026-12-03T12:07:08",
  "sets": [
-  {
-   "date": "2026-11-30",
-   "day_title": "понедельник",
-   "week_type": "знаменатель",
-   "items": [
-    {
-     "tape": 2,
-     "group": "207-ПК",
-     "subject": "История",
-     "teacher": null,
-     "room": "А 1-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "207-ПК-25"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "249-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_ponedelnik_30.11.pdf"
-  },
   {
    "date": "2026-12-01",
    "day_title": null,
