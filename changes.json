@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:07:08",
+ "generated_at": "2026-12-03T17:07:08",
  "sets": [
   {
    "date": "2026-12-01",
@@ -20,6 +20,38 @@
     }
    ],
    "source": "site: izmeneniya_vtornik_01.12.pdf"
+  },
+  {
+   "date": "2026-12-04",
+   "day_title": "пятница",
+   "week_type": "знаменатель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "101-КТЭС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "207-ПК",
+     "subject": "История",
+     "teacher": null,
+     "room": "А 1-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_pyatnitsa_04.12.pdf"
   }
  ]
 }
