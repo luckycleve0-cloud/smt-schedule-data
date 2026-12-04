@@ -1,26 +1,6 @@
 {
- "generated_at": "2026-12-03T17:07:08",
+ "generated_at": "2026-12-04T16:07:08",
  "sets": [
-  {
-   "date": "2026-12-01",
-   "day_title": null,
-   "week_type": null,
-   "items": [
-    {
-     "tape": 2,
-     "group": "207-ПК",
-     "subject": "Организация хранения",
-     "teacher": null,
-     "room": "Б Л-1",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "207-ПК-25"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_vtornik_01.12.pdf"
-  },
   {
    "date": "2026-12-04",
    "day_title": "пятница",
