@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:43:35.468548+07:00",
+  "updatedAt": "2026-12-04T23:50:02.724389+07:00",
   "items": [
     {
       "id": "site-practice:ochnoe",
@@ -42,13 +42,13 @@
       "archived": false
     },
     {
-      "id": "site-practice:https://www.satehm.ru/userfiles/ufiles/studentam/izmeneniya_pyatnitsa_04.12.pdf",
+      "id": "site-practice:https://www.satehm.ru/userfiles/ufiles/studentam/izmeneniya_subbota_05.12.pdf",
       "source": "site",
       "category": "practice",
       "title": "Замены в расписании",
       "text": "Материал сайта техникума.",
       "date": null,
-      "url": "https://www.satehm.ru/userfiles/ufiles/studentam/izmeneniya_pyatnitsa_04.12.pdf",
+      "url": "https://www.satehm.ru/userfiles/ufiles/studentam/izmeneniya_subbota_05.12.pdf",
       "imageUrl": null,
       "videoUrl": null,
       "images": [],
