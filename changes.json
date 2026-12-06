@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:07:08",
+ "generated_at": "2026-12-06T20:07:10",
  "sets": [
   {
    "date": "2026-12-04",
@@ -32,6 +32,50 @@
     }
    ],
    "source": "site: izmeneniya_pyatnitsa_04.12.pdf"
+  },
+  {
+   "date": "2026-12-07",
+   "day_title": "понедельник",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 4,
+     "group": "249-КЭП",
+     "subject": "ДОУ Климова Н.В.",
+     "teacher": null,
+     "room": "А 2-03",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "249-КЭП-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "202-КИСП",
+     "subject": "Операционные системы",
+     "teacher": null,
+     "room": "А 3-09",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-КИСП-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-КАРХ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КАРХ-26"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_ponedelnik_07.12.pdf"
   }
  ]
 }
