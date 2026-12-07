@@ -1,38 +1,6 @@
 {
- "generated_at": "2026-12-06T20:07:10",
+ "generated_at": "2026-12-07T18:07:09",
  "sets": [
-  {
-   "date": "2026-12-04",
-   "day_title": "пятница",
-   "week_type": "знаменатель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "101-КТЭС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "207-ПК",
-     "subject": "История",
-     "teacher": null,
-     "room": "А 1-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "207-ПК-25"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_pyatnitsa_04.12.pdf"
-  },
   {
    "date": "2026-12-07",
    "day_title": "понедельник",
@@ -76,6 +44,26 @@
     }
    ],
    "source": "site: izmeneniya_ponedelnik_07.12.pdf"
+  },
+  {
+   "date": "2026-12-08",
+   "day_title": "вторник",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "108-КДП",
+     "subject": "Иностранный язык",
+     "teacher": null,
+     "room": "Б 1-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "108-КДП-26"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_vtornik_08.12.pdf"
   }
  ]
 }
