@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:07:09",
+ "generated_at": "2026-12-08T17:07:11",
  "sets": [
   {
    "date": "2026-12-07",
@@ -64,6 +64,110 @@
     }
    ],
    "source": "site: izmeneniya_vtornik_08.12.pdf"
+  },
+  {
+   "date": "2026-12-09",
+   "day_title": "среда",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 4,
+     "group": "202-КИСП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "202-КИСП-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "101-КТЭС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "249-КЭП",
+     "subject": "ДОУ Климова Н.В.",
+     "teacher": null,
+     "room": "А 2-03",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "249-КЭП-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "110-ОНС",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "А 4-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "110-ОНС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "103-РАП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-РАП-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "108-КДП",
+     "subject": "История",
+     "teacher": null,
+     "room": "А 1-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "108-КДП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "109-ПК",
+     "subject": "Литература",
+     "teacher": null,
+     "room": "Б 1-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "436-ТО",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "436-ТО-23"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_sreda_09.12.pdf"
   }
  ]
 }
