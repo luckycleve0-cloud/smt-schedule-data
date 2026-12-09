@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:07:11",
+ "generated_at": "2026-12-09T16:07:12",
  "sets": [
   {
    "date": "2026-12-07",
@@ -168,6 +168,74 @@
     }
    ],
    "source": "site: izmeneniya_sreda_09.12.pdf"
+  },
+  {
+   "date": "2026-12-10",
+   "day_title": "четверг",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "202-КИСП",
+     "subject": "Операционные системы",
+     "teacher": null,
+     "room": null,
+     "remote": true,
+     "cancelled": false,
+     "groups": [
+      "202-КИСП-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "454-ТМ",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "Б 2-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "454-ТМ-23"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "160-ТМ",
+     "subject": "Основы безопасности и защи- ты Родины",
+     "teacher": null,
+     "room": "Б 4-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "160-ТМ-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "150-КЭП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "108-КДП",
+     "subject": "История",
+     "teacher": null,
+     "room": "А 1-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "108-КДП-26"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_chetverg_10.12.pdf"
   }
  ]
 }
