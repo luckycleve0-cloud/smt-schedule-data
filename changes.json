@@ -1,50 +1,6 @@
 {
- "generated_at": "2026-12-09T16:07:12",
+ "generated_at": "2026-12-10T22:45:27",
  "sets": [
-  {
-   "date": "2026-12-07",
-   "day_title": "понедельник",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 4,
-     "group": "249-КЭП",
-     "subject": "ДОУ Климова Н.В.",
-     "teacher": null,
-     "room": "А 2-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "202-КИСП",
-     "subject": "Операционные системы",
-     "teacher": null,
-     "room": "А 3-09",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "202-КИСП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-КАРХ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КАРХ-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_ponedelnik_07.12.pdf"
-  },
   {
    "date": "2026-12-08",
    "day_title": "вторник",
@@ -236,6 +192,74 @@
     }
    ],
    "source": "site: izmeneniya_chetverg_10.12.pdf"
+  },
+  {
+   "date": "2026-12-11",
+   "day_title": "пятница",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "101-КТЭС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "139-ТО",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "139-ТО-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "150-КЭП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "110-ОНС",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "А 4-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "110-ОНС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "131-КСВ",
+     "subject": "История",
+     "teacher": null,
+     "room": "А 1-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "131-КСВ-26"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_pyatnitsa_11.12.pdf"
   }
  ]
 }
