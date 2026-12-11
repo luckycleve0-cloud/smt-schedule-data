@@ -1,26 +1,6 @@
 {
- "generated_at": "2026-12-10T22:45:27",
+ "generated_at": "2026-12-11T16:07:09",
  "sets": [
-  {
-   "date": "2026-12-08",
-   "day_title": "вторник",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "108-КДП",
-     "subject": "Иностранный язык",
-     "teacher": null,
-     "room": "Б 1-02",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "108-КДП-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_vtornik_08.12.pdf"
-  },
   {
    "date": "2026-12-09",
    "day_title": "среда",
@@ -260,6 +240,98 @@
     }
    ],
    "source": "site: izmeneniya_pyatnitsa_11.12.pdf"
+  },
+  {
+   "date": "2026-12-12",
+   "day_title": "суббота",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 1,
+     "group": "131-КСВ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "131-КСВ-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "131-КСВ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "131-КСВ-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "150-КЭП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "150-КЭП",
+     "subject": "История",
+     "teacher": null,
+     "room": "Б 4-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "109-ПК",
+     "subject": "История",
+     "teacher": null,
+     "room": "Б 4-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "109-ПК",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "238-ТО",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "238-ТО-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_subbota_12.12.pdf"
   }
  ]
 }
