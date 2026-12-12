@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T21:46:25.520591+07:00",
+  "updatedAt": "2026-12-12T14:39:26.013343+07:00",
   "vkOk": true,
-  "siteOk": true,
+  "siteOk": false,
   "counts": {
-    "feed": 100,
+    "feed": 50,
     "vk": 50,
-    "news": 50,
-    "session": 4,
-    "practice": 8,
+    "news": 0,
+    "session": 1,
+    "practice": 1,
     "archive": 79
   }
 }
