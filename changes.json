@@ -1,246 +1,6 @@
 {
- "generated_at": "2026-12-11T16:07:09",
+ "generated_at": "2026-12-14T00:07:10",
  "sets": [
-  {
-   "date": "2026-12-09",
-   "day_title": "среда",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 4,
-     "group": "202-КИСП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "202-КИСП-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "101-КТЭС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "249-КЭП",
-     "subject": "ДОУ Климова Н.В.",
-     "teacher": null,
-     "room": "А 2-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "110-ОНС",
-     "subject": "Математика",
-     "teacher": null,
-     "room": "А 4-07",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "110-ОНС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "103-РАП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-РАП-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "108-КДП",
-     "subject": "История",
-     "teacher": null,
-     "room": "А 1-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "108-КДП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "109-ПК",
-     "subject": "Литература",
-     "teacher": null,
-     "room": "Б 1-07",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "109-ПК-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "436-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "436-ТО-23"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_sreda_09.12.pdf"
-  },
-  {
-   "date": "2026-12-10",
-   "day_title": "четверг",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "202-КИСП",
-     "subject": "Операционные системы",
-     "teacher": null,
-     "room": null,
-     "remote": true,
-     "cancelled": false,
-     "groups": [
-      "202-КИСП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "454-ТМ",
-     "subject": "Математика",
-     "teacher": null,
-     "room": "Б 2-02",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "454-ТМ-23"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "160-ТМ",
-     "subject": "Основы безопасности и защи- ты Родины",
-     "teacher": null,
-     "room": "Б 4-01",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "160-ТМ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "150-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "108-КДП",
-     "subject": "История",
-     "teacher": null,
-     "room": "А 1-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "108-КДП-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_chetverg_10.12.pdf"
-  },
-  {
-   "date": "2026-12-11",
-   "day_title": "пятница",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "101-КТЭС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "139-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "139-ТО-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "150-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "110-ОНС",
-     "subject": "Математика",
-     "teacher": null,
-     "room": "А 4-07",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "110-ОНС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "131-КСВ",
-     "subject": "История",
-     "teacher": null,
-     "room": "А 1-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "131-КСВ-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_pyatnitsa_11.12.pdf"
-  },
   {
    "date": "2026-12-12",
    "day_title": "суббота",
@@ -332,6 +92,206 @@
     }
    ],
    "source": "site: izmeneniya_subbota_12.12.pdf"
+  },
+  {
+   "date": "2026-12-14",
+   "day_title": "понедельник",
+   "week_type": "знаменатель",
+   "items": [
+    {
+     "tape": 2,
+     "group": "103-КАРХ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КАРХ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "202-КИСП",
+     "subject": "Операционные системы",
+     "teacher": null,
+     "room": "А 2-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-КИСП-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "131-КСВ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "131-КСВ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "101-КТЭС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "130-СВ",
+     "subject": "Основы безопасности и за- щиты Родины",
+     "teacher": null,
+     "room": "Б 4-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "130-СВ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "110-ОНС",
+     "subject": "Основы безопасности и за- щиты Родины",
+     "teacher": null,
+     "room": "Б 4-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "110-ОНС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "108-КДП",
+     "subject": "История",
+     "teacher": null,
+     "room": "А 1-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "108-КДП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "109-ПК",
+     "subject": "История",
+     "teacher": null,
+     "room": "Б 4-03",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "109-ПК",
+     "subject": "Обществознание",
+     "teacher": null,
+     "room": "Б 4-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "103-КСЭЗ",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "А 4-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "103-КСЭЗ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "249-КЭП",
+     "subject": "Налоги",
+     "teacher": null,
+     "room": "А 2-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "249-КЭП-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "207-ПК",
+     "subject": "Иностранный язык",
+     "teacher": null,
+     "room": "А 1-12",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "160-ТМ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "160-ТМ-26"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "202-ИМС",
+     "subject": "МДК 01.01",
+     "teacher": null,
+     "room": "Б 4-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-ИМС-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "150-КЭП",
+     "subject": "Обществознание",
+     "teacher": null,
+     "room": "Б 4-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "238-ТО",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "238-ТО-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_ponedelnik_14.12.2026.pdf"
   }
  ]
 }
