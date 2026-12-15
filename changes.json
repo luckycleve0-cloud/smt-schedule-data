@@ -1,98 +1,6 @@
 {
- "generated_at": "2026-12-14T17:07:10",
+ "generated_at": "2026-12-15T17:07:08",
  "sets": [
-  {
-   "date": "2026-12-12",
-   "day_title": "суббота",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 1,
-     "group": "131-КСВ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "131-КСВ-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "131-КСВ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "131-КСВ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "150-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "150-КЭП",
-     "subject": "История",
-     "teacher": null,
-     "room": "Б 4-02",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "109-ПК",
-     "subject": "История",
-     "teacher": null,
-     "room": "Б 4-02",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "109-ПК-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "109-ПК",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "109-ПК-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "238-ТО",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "238-ТО-25"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_subbota_12.12.pdf"
-  },
   {
    "date": "2026-12-14",
    "day_title": "понедельник",
@@ -468,6 +376,194 @@
     }
    ],
    "source": "site: izmeneniya_vtornik_15.12.pdf"
+  },
+  {
+   "date": "2026-12-16",
+   "day_title": "среда",
+   "week_type": "знаменатель",
+   "items": [
+    {
+     "tape": 4,
+     "group": "455-ТМ",
+     "subject": "Компьютерная графика",
+     "teacher": null,
+     "room": "Б 4-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "455-ТМ-23"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-ИМС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-ИМС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "101-КТЭС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "258-ТМ",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "258-ТМ-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "150-КЭП",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "Б 3-03",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "150-КЭП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-РАП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-РАП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-КАРХ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КАРХ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "249-КЭП",
+     "subject": "ДОУ",
+     "teacher": null,
+     "room": "А 2-03",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "249-КЭП-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "249-КЭП",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "249-КЭП-25"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "103-КСЭЗ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КСЭЗ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "103-КСЭЗ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КСЭЗ-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "238-ТО",
+     "subject": "МДК 01.01",
+     "teacher": null,
+     "room": "А 3-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "238-ТО-25"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "436-ТО",
+     "subject": "Технология отрасли",
+     "teacher": null,
+     "room": "Б 1-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "436-ТО-23"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "202-КСЭЗ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "202-КСЭЗ-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "139-ТО",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "139-ТО-26"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_sreda_16.12.pdf"
   }
  ]
 }
