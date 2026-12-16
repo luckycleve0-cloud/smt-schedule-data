@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:07:08",
+ "generated_at": "2026-12-16T17:07:09",
  "sets": [
   {
    "date": "2026-12-14",
@@ -564,6 +564,254 @@
     }
    ],
    "source": "site: izmeneniya_sreda_16.12.pdf"
+  },
+  {
+   "date": "2026-12-17",
+   "day_title": "четверг",
+   "week_type": "знаменатель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "202-КИСП",
+     "subject": "Информационные техноло- гии",
+     "teacher": null,
+     "room": "А 3-09",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-КИСП-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "454-ТМ",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "454-ТМ-23"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "455-ТМ",
+     "subject": "Компьютерная графика",
+     "teacher": null,
+     "room": "Б 4-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "455-ТМ-23"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "455-ТМ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "455-ТМ-23"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "130-СВ",
+     "subject": "Физика",
+     "teacher": null,
+     "room": "А 1-12",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "130-СВ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "130-СВ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "130-СВ-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "101-КТЭС",
+     "subject": "Информатика",
+     "teacher": null,
+     "room": "Б 2-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "101-КТЭС-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "258-ТМ",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "258-ТМ-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "131-КСВ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "131-КСВ-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "110-ОНС",
+     "subject": "Информатика",
+     "teacher": null,
+     "room": "Б 4-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "110-ОНС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "108-КДП",
+     "subject": "Математика",
+     "teacher": null,
+     "room": "Б 2-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "108-КДП-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-КАРХ",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-КАРХ-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "103-КСЭЗ",
+     "subject": "Информатика",
+     "teacher": null,
+     "room": "А 3-10",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "103-КСЭЗ-26"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "103-ИМС",
+     "subject": "Физика",
+     "teacher": null,
+     "room": "А 1-12",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "103-ИМС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "103-ИМС",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "103-ИМС-26"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "202-ИМС",
+     "subject": "Основы BIM",
+     "teacher": null,
+     "room": "Б 4-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-ИМС-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "109-ПК",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "109-ПК-26"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "202-КСЭЗ",
+     "subject": "Иностранный язык",
+     "teacher": null,
+     "room": "Б 3-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-КСЭЗ-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "202-КСЭЗ",
+     "subject": "МДК 06.01",
+     "teacher": null,
+     "room": "А М-10",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "202-КСЭЗ-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "357-ТМ",
+     "subject": "МДК 06.02",
+     "teacher": null,
+     "room": "А 4-01",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "357-ТМ-24"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_chetverg_17.12.pdf"
   }
  ]
 }
