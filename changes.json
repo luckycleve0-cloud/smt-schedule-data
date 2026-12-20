@@ -1,442 +1,6 @@
 {
- "generated_at": "2026-12-18T15:07:09",
+ "generated_at": "2026-12-20T22:07:09",
  "sets": [
-  {
-   "date": "2026-12-16",
-   "day_title": "среда",
-   "week_type": "знаменатель",
-   "items": [
-    {
-     "tape": 4,
-     "group": "455-ТМ",
-     "subject": "Компьютерная графика",
-     "teacher": null,
-     "room": "Б 4-05",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "455-ТМ-23"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-ИМС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-ИМС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "101-КТЭС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "258-ТМ",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "258-ТМ-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "150-КЭП",
-     "subject": "Математика",
-     "teacher": null,
-     "room": "Б 3-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-РАП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-РАП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-КАРХ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КАРХ-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "249-КЭП",
-     "subject": "ДОУ",
-     "teacher": null,
-     "room": "А 2-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "249-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "103-КСЭЗ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КСЭЗ-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "103-КСЭЗ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КСЭЗ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "238-ТО",
-     "subject": "МДК 01.01",
-     "teacher": null,
-     "room": "А 3-06",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "238-ТО-25"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "436-ТО",
-     "subject": "Технология отрасли",
-     "teacher": null,
-     "room": "Б 1-07",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "436-ТО-23"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "202-КСЭЗ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "202-КСЭЗ-25"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "139-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "139-ТО-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_sreda_16.12.pdf"
-  },
-  {
-   "date": "2026-12-17",
-   "day_title": "четверг",
-   "week_type": "знаменатель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "202-КИСП",
-     "subject": "Информационные техноло- гии",
-     "teacher": null,
-     "room": "А 3-09",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "202-КИСП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "454-ТМ",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "454-ТМ-23"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "455-ТМ",
-     "subject": "Компьютерная графика",
-     "teacher": null,
-     "room": "Б 4-05",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "455-ТМ-23"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "455-ТМ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "455-ТМ-23"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "130-СВ",
-     "subject": "Физика",
-     "teacher": null,
-     "room": "А 1-12",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "130-СВ-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "130-СВ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "130-СВ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "101-КТЭС",
-     "subject": "Информатика",
-     "teacher": null,
-     "room": "Б 2-06",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "258-ТМ",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "258-ТМ-25"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "131-КСВ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "131-КСВ-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "110-ОНС",
-     "subject": "Информатика",
-     "teacher": null,
-     "room": "Б 4-06",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "110-ОНС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "108-КДП",
-     "subject": "Математика",
-     "teacher": null,
-     "room": "Б 2-01",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "108-КДП-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-КАРХ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КАРХ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "103-КСЭЗ",
-     "subject": "Информатика",
-     "teacher": null,
-     "room": "А 3-10",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "103-КСЭЗ-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "103-ИМС",
-     "subject": "Физика",
-     "teacher": null,
-     "room": "А 1-12",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "103-ИМС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "103-ИМС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-ИМС-26"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "202-ИМС",
-     "subject": "Основы BIM",
-     "teacher": null,
-     "room": "Б 4-05",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "202-ИМС-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "109-ПК",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "109-ПК-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "202-КСЭЗ",
-     "subject": "Иностранный язык",
-     "teacher": null,
-     "room": "Б 3-05",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "202-КСЭЗ-25"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "202-КСЭЗ",
-     "subject": "МДК 06.01",
-     "teacher": null,
-     "room": "А М-10",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "202-КСЭЗ-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "357-ТМ",
-     "subject": "МДК 06.02",
-     "teacher": null,
-     "room": "А 4-01",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "357-ТМ-24"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_chetverg_17.12.pdf"
-  },
   {
    "date": "2026-12-18",
    "day_title": "пятница",
@@ -992,6 +556,50 @@
     }
    ],
    "source": "site: izmeneniya_subbota_19.12.pdf"
+  },
+  {
+   "date": "2026-12-21",
+   "day_title": "понедельник",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 3,
+     "group": "207-ПК",
+     "subject": "Иностранный язык",
+     "teacher": null,
+     "room": "Б 3-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "301-КИМС",
+     "subject": "МДК 02.03",
+     "teacher": null,
+     "room": "Б 4-04",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "301-КИМС-24"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "301-КИМС",
+     "subject": "Физкультура",
+     "teacher": null,
+     "room": "А",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "301-КИМС-24"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_ponedelnik_21.12.pdf"
   }
  ]
 }
