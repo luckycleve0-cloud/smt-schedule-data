@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:08:55.859335+07:00",
+  "updatedAt": "2026-12-21T14:13:06.814487+07:00",
   "items": [
     {
       "id": "vk:-163602619_4305",
@@ -1612,6 +1612,20 @@
       ],
       "archived": true,
       "archivedAt": "2026-12-19T14:42:26.922169+07:00"
+    },
+    {
+      "id": "vk:-163602619_4412",
+      "source": "vk",
+      "category": "news",
+      "title": "Пост VK",
+      "text": "",
+      "date": "2026-11-25",
+      "url": "https://vk.com/wall-163602619_4412",
+      "imageUrl": null,
+      "videoUrl": "https://vk.com/video-187993858_456241087?access_key=8a82b3f5688b1afc56",
+      "images": [],
+      "archived": true,
+      "archivedAt": "2026-12-21T14:13:06.814396+07:00"
     }
   ]
 }

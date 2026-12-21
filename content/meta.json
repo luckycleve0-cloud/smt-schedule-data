@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:08:55.859335+07:00",
+  "updatedAt": "2026-12-21T14:13:06.814487+07:00",
   "vkOk": true,
   "siteOk": false,
   "counts": {
@@ -9,6 +9,6 @@
     "news": 0,
     "session": 1,
     "practice": 1,
-    "archive": 94
+    "archive": 95
   }
 }
