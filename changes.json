@@ -1,218 +1,6 @@
 {
- "generated_at": "2026-12-21T19:47:36",
+ "generated_at": "2026-12-23T02:26:13",
  "sets": [
-  {
-   "date": "2026-12-19",
-   "day_title": "суббота",
-   "week_type": "знаменатель",
-   "items": [
-    {
-     "tape": 1,
-     "group": "455-ТМ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "455-ТМ-23"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "139-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "139-ТО-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "131-КСВ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "131-КСВ-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "110-ОНС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "110-ОНС-26"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "101-КТЭС",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "101-КТЭС-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "108-КДП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "108-КДП-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "109-ПК",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "109-ПК-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "103-КАРХ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "103-КАРХ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "249-КЭП",
-     "subject": "ДОУ",
-     "teacher": null,
-     "room": "А 2-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "249-КЭП",
-     "subject": "ДОУ",
-     "teacher": null,
-     "room": "А 2-03",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "249-КЭП-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "160-ТМ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "160-ТМ-26"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "238-ТО",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "238-ТО-25"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "436-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "436-ТО-23"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "436-ТО",
-     "subject": null,
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "436-ТО-23"
-     ]
-    },
-    {
-     "tape": 1,
-     "group": "357-ТМ",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "357-ТМ-24"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "258-ТМ",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "258-ТМ-25"
-     ]
-    },
-    {
-     "tape": 2,
-     "group": "150-КЭП",
-     "subject": null,
-     "teacher": null,
-     "room": null,
-     "remote": false,
-     "cancelled": true,
-     "groups": [
-      "150-КЭП-26"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_subbota_19.12.pdf"
-  },
   {
    "date": "2026-12-21",
    "day_title": "понедельник",
@@ -276,6 +64,38 @@
     }
    ],
    "source": "site: izmeneniya_vtornik.pdf"
+  },
+  {
+   "date": "2026-12-23",
+   "day_title": "среда",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 1,
+     "group": "208-КПК",
+     "subject": "Микробиология",
+     "teacher": null,
+     "room": "Б 1-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "208-КПК-25"
+     ]
+    },
+    {
+     "tape": 3,
+     "group": "208-КПК",
+     "subject": "Иностранный язык",
+     "teacher": null,
+     "room": "Б 1-02",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "208-КПК-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_sreda.pdf"
   }
  ]
 }
