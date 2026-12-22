@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:33:15.101694+07:00",
+  "updatedAt": "2026-12-22T22:49:40.965759+07:00",
   "items": [
     {
       "id": "vk:-163602619_4305",
@@ -1643,6 +1643,36 @@
       ],
       "archived": true,
       "archivedAt": "2026-12-22T00:52:27.805516+07:00"
+    },
+    {
+      "id": "vk:-163602619_4415",
+      "source": "vk",
+      "category": "news",
+      "title": "Приказы о зачислении поступающих от 25.11.2026",
+      "text": "https://satehm.ru/abitur/ Приказ о зачислении поступающих № 536-С очное бюджет № 536-С от 25.11.2026 https://satehm.ru/userfiles/ufiles/abiturientam/ochnoe_byudzhet_536s_ot_25.11.2026_sign.pdf Приказ о зачислении поступающих № 537-С очное внебюджет № 537-С от 25.11.2026 https://satehm.ru/userfiles/ufiles/abiturientam/ochnoe_vnebyudzhet_537s_ot_25.11.2026_sign.pdf",
+      "date": "2026-11-25",
+      "url": "https://vk.com/wall-163602619_4415",
+      "imageUrl": null,
+      "videoUrl": null,
+      "images": [],
+      "archived": true,
+      "archivedAt": "2026-12-22T22:49:40.965591+07:00"
+    },
+    {
+      "id": "vk:-163602619_4414",
+      "source": "vk",
+      "category": "news",
+      "title": "Каким вы видите своё будущее?",
+      "text": "Социологи хотят узнать о ваших планах, мечтах и о том, какие возможности для себя вы видите. Опрос специально для студентов среднего профессионального образования. Поделиться своим мнением можно здесь: https://clck.ru/3XE2dQ",
+      "date": "2026-11-25",
+      "url": "https://vk.com/wall-163602619_4414",
+      "imageUrl": "https://sun9-53.userapi.com/s/v1/ig2/plOTz_bopJNP0CnaqH8TwPF3L-nw_WFyoNIVrI1FzED5ss1EQIjy73tbM-T9T05i97_tcukYMFA_KsyYESfAj97w_FG-4Q.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=1254x0",
+      "videoUrl": null,
+      "images": [
+        "https://sun9-53.userapi.com/s/v1/ig2/plOTz_bopJNP0CnaqH8TwPF3L-nw_WFyoNIVrI1FzED5ss1EQIjy73tbM-T9T05i97_tcukYMFA_KsyYESfAj97w_FG-4Q.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&cs=1254x0"
+      ],
+      "archived": true,
+      "archivedAt": "2026-12-22T22:49:40.965591+07:00"
     }
   ]
 }
