@@ -1,50 +1,6 @@
 {
- "generated_at": "2026-12-23T02:26:13",
+ "generated_at": "2026-12-24T22:21:25",
  "sets": [
-  {
-   "date": "2026-12-21",
-   "day_title": "понедельник",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "207-ПК",
-     "subject": "Иностранный язык",
-     "teacher": null,
-     "room": "Б 3-05",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "207-ПК-25"
-     ]
-    },
-    {
-     "tape": 3,
-     "group": "301-КИМС",
-     "subject": "МДК 02.03",
-     "teacher": null,
-     "room": "Б 4-04",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "301-КИМС-24"
-     ]
-    },
-    {
-     "tape": 4,
-     "group": "301-КИМС",
-     "subject": "Физкультура",
-     "teacher": null,
-     "room": "А",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "301-КИМС-24"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_ponedelnik_21.12.pdf"
-  },
   {
    "date": "2026-12-22",
    "day_title": "вторник",
@@ -96,6 +52,74 @@
     }
    ],
    "source": "site: izmeneniya_sreda.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "day_title": "пятница",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 1,
+     "group": "207-ПК",
+     "subject": "Рисование и лепка",
+     "teacher": null,
+     "room": "Б 3-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    },
+    {
+     "tape": 1,
+     "group": "301-КИМС",
+     "subject": "МДК 03.03",
+     "teacher": null,
+     "room": "Б 4-05",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "301-КИМС-24"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "208-КПК",
+     "subject": "Рисование и лепка",
+     "teacher": null,
+     "room": "Б 3-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "208-КПК-25"
+     ]
+    },
+    {
+     "tape": 4,
+     "group": "208-КПК",
+     "subject": null,
+     "teacher": null,
+     "room": null,
+     "remote": false,
+     "cancelled": true,
+     "groups": [
+      "208-КПК-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "207-ПК",
+     "subject": "МДК 07.01",
+     "teacher": null,
+     "room": "Б 3-06",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_pyatnitsa.pdf"
   }
  ]
 }
