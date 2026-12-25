@@ -1,26 +1,6 @@
 {
- "generated_at": "2026-12-24T22:21:25",
+ "generated_at": "2026-12-25T23:09:03",
  "sets": [
-  {
-   "date": "2026-12-22",
-   "day_title": "вторник",
-   "week_type": "числитель",
-   "items": [
-    {
-     "tape": 3,
-     "group": "207-ПК",
-     "subject": "МДК 07.01",
-     "teacher": null,
-     "room": "Б 1-02",
-     "remote": false,
-     "cancelled": false,
-     "groups": [
-      "207-ПК-25"
-     ]
-    }
-   ],
-   "source": "site: izmeneniya_vtornik.pdf"
-  },
   {
    "date": "2026-12-23",
    "day_title": "среда",
@@ -120,6 +100,38 @@
     }
    ],
    "source": "site: izmeneniya_pyatnitsa.pdf"
+  },
+  {
+   "date": "2026-12-26",
+   "day_title": "суббота",
+   "week_type": "числитель",
+   "items": [
+    {
+     "tape": 1,
+     "group": "207-ПК",
+     "subject": "Рисование и лепка",
+     "teacher": null,
+     "room": "Б 1-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    },
+    {
+     "tape": 2,
+     "group": "207-ПК",
+     "subject": "Микробиология",
+     "teacher": null,
+     "room": "Б 1-07",
+     "remote": false,
+     "cancelled": false,
+     "groups": [
+      "207-ПК-25"
+     ]
+    }
+   ],
+   "source": "site: izmeneniya_subbota.pdf"
   }
  ]
 }
