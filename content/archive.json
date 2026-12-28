@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:53:34.259454+07:00",
+  "updatedAt": "2026-12-28T23:11:34.595481+07:00",
   "items": [
     {
       "id": "vk:-163602619_4305",
@@ -1881,6 +1881,20 @@
       ],
       "archived": true,
       "archivedAt": "2026-12-27T21:27:21.376188+07:00"
+    },
+    {
+      "id": "vk:-163602619_4437",
+      "source": "vk",
+      "category": "news",
+      "title": "Приказы о зачислении поступающих от 01.12.2026",
+      "text": "https://satehm.ru/abitur/ Приказ о зачислении поступающих № 546-С очное бюджет № 546-С от 01.12.2026 https://satehm.ru/userfiles/ufiles/abiturientam/zaochnoe_byudzhet_546s_ot_01.12.2026_sign.pdf Приказ о зачислении поступающих № 547-С очное внебюджет № 547-С от 01.12.2026 https://satehm.ru/userfiles/ufiles/abiturientam/zaochnoe_vnebyudzhet_547s_ot_01.12.2026_sign.pdf",
+      "date": "2026-12-02",
+      "url": "https://vk.com/wall-163602619_4437",
+      "imageUrl": null,
+      "videoUrl": null,
+      "images": [],
+      "archived": true,
+      "archivedAt": "2026-12-28T23:11:34.595324+07:00"
     }
   ]
 }
