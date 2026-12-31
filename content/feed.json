@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:50:19.279981+07:00",
+  "updatedAt": "2026-12-31T23:13:48.222261+07:00",
   "items": [
+    {
+      "id": "vk:-163602619_4494",
+      "source": "vk",
+      "category": "news",
+      "title": "Губернатор Михаил Котюков поздравил жителей Красноярского края с Новым годом.",
+      "text": "",
+      "date": "2026-12-31",
+      "url": "https://vk.com/wall-163602619_4494",
+      "imageUrl": null,
+      "videoUrl": "https://vk.com/video478436141_456239251?access_key=e708a5c3d8481e9484",
+      "images": [],
+      "archived": false
+    },
     {
       "id": "vk:-163602619_4493",
       "source": "vk",
@@ -800,24 +813,6 @@
         "https://sun9-6.userapi.com/s/v1/ig2/4u2LvyHK3avn6GMON7vGUfiF96q6-rkmKhKDFKOVH0SFowgmp4Ae6RAbFlMLaIYQk812F26Tp_a70xXR9ZVgVZV8.jpg?quality=95&crop=0,0,1920,1920&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1920x0",
         "https://sun9-71.userapi.com/s/v1/ig2/56gehfbmBRIoSKIHTIXCooCHNvtq3g1SbI8v7koGywTi-2dEi0mu-7-eY-ErIBSezNeEB9TsVbPA176yGXTag8lZ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1920x0",
         "https://sun9-87.userapi.com/s/v1/ig2/fzOzx-y6qnSeFilEpStgL5_DUr-EZzgxLH_uYjkHyzEG9VM-a_hSQVVbleBjoy9jk2X3aMhcpVM2yO9eegqfp7bB4IuSLQ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1920x0"
-      ],
-      "archived": false
-    },
-    {
-      "id": "vk:-163602619_4439",
-      "source": "vk",
-      "category": "events",
-      "title": "«Я буду видеть сердцем»: студенты «Импульса» встретились с миром Эдуарда Асадова",
-      "text": "В рамках Всероссийской Недели «Открыто для всех» студенты групп 130-СВ-26 и 103-КАРХ-26 посетили Библиотечно-музейный комплекс города Сосновоборска. Мероприятие было посвящено жизни и творчеству поэта Эдуарда Асадова. Встреча прошла не в формате лекции, а как открытый диалог — с живым погружением в историю жизни и творчества человека, который в двадцать лет потерял зрение, но не утратил способности видеть мир. Ребята познакомились со стихотворениями Асадова и попытались прочувствовать его мир по-особенному: слушая аудиозаписи поэтических чтений с закрытыми глазами. Так стало возможным иначе — на ощупь сердцем — понять то, что чувствуют люди с нарушением зрения. Студенты узнали много нового и практичного: познакомились со шрифтом Брайля, узнали о существовании специальных библиотек для незрячих и, что не менее важно, — об этике общения с людьми с нарушениями зрения: как помочь, не навязывая помощь, и как общаться естественно и бережно. Завершилась встреча ознакомлением с выставкой литературы «Я вижу мир сердцем». Эдуард Асадов написал: «Я буду видеть сердцем, наконец!» Его судьба — лучшее подтверждение этих слов: после тяжёлого ранения поэт продолжал писать и выступать перед людьми, став для миллионов примером настоящей силы духа. Мероприятие оставило глубокий след в сердцах ребят: они не просто узнали имя поэта — на миг увидели мир его глазами. Или, точнее, его сердцем. #НавигаторыСПО24 #безграницНД",
-      "date": "2026-12-02",
-      "url": "https://vk.com/wall-163602619_4439",
-      "imageUrl": "https://sun9-47.userapi.com/s/v1/ig2/BMKzAd_SZXcP3Ld_EexZt6C2aMfsN0zhY0F-tI6dTaN3M1Ipi3wZYDkRKh_XItRh9IV9mYmmqFeJxmSYPAh5ShY2.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1920x0",
-      "videoUrl": null,
-      "images": [
-        "https://sun9-47.userapi.com/s/v1/ig2/BMKzAd_SZXcP3Ld_EexZt6C2aMfsN0zhY0F-tI6dTaN3M1Ipi3wZYDkRKh_XItRh9IV9mYmmqFeJxmSYPAh5ShY2.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1920x0",
-        "https://sun9-2.userapi.com/s/v1/ig2/SCTRxuMs61TZUL1Hv30IEK4-ao024IFXE8yJ3NUu8QjqseSp6bo6udl4Guz6NjvnKXOAruKD06zNnwSSXWEHlRuV.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1920x0",
-        "https://sun9-70.userapi.com/s/v1/ig2/dY5jCXDobPaHZUczL-Gq0JXpg1425F0g_juzxQWsjtbn194aLB-BjnFjQdBXEehHQT-LLuf94N0QDgwayepugdsE.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1920x1080&from=bu&cs=1920x0",
-        "https://sun9-68.userapi.com/s/v1/ig2/tismamTMU0igL4-dkyok5GKlVkkcvMqdp1tbOraWoUe79Y9lD43kq9a0R8nUHaCpbaUOxFqS45LeEQSc3WCmCNBYLOD3-Q.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920&from=bu&cs=1440x0"
       ],
       "archived": false
     },
